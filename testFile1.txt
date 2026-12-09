@@ -1,5 +1,4 @@
 123 -first commit
-
 456 -first commit
 
 oops -second commit
@@ -9,3 +8,5 @@ line added via git bash echo
 
 commit test
 another line
+
+new line for gui
